@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestion Étudiants</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Gestion des Étudiants</h1>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Nom étudiant">
+        <input type="text" id="class" placeholder="Classe">
+        <input type="number" id="grade" placeholder="Note (/20)">
+        <button onclick="addStudent()">Ajouter</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Rechercher..." onkeyup="searchStudent()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Classe</th>
+                <th>Note</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
